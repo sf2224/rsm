@@ -1,0 +1,16 @@
+{
+  "asOfDate": "2026-11-24",
+  "checksum": "7f194484284833b77d561aae6780374b2da8835839be9405ff3e134405b5397c",
+  "files": {
+    "uk": {
+      "social-1.png": "imi-russias-crimes_2026-11-24_uk_1080x1350_1-of-2.png",
+      "social-2.png": "imi-russias-crimes_2026-11-24_uk_1080x1350_2-of-2.png",
+      "wide-1.png": "imi-russias-crimes_2026-11-24_uk_1920x1080.png"
+    },
+    "en": {
+      "social-1.png": "imi-russias-crimes_2026-11-24_en_1080x1350_1-of-2.png",
+      "social-2.png": "imi-russias-crimes_2026-11-24_en_1080x1350_2-of-2.png",
+      "wide-1.png": "imi-russias-crimes_2026-11-24_en_1920x1080.png"
+    }
+  }
+}
