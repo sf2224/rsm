@@ -3,8 +3,8 @@
   "version": 1,
   "snapshots": [
     {
-      "revision": 15,
-      "publishedAt": "2026-11-26T10:48:37.656Z",
+      "revision": 16,
+      "publishedAt": "2026-11-30T11:49:08.948Z",
       "data": {
         "schemaVersion": 1,
         "totalCrimes": 993,
@@ -43,7 +43,7 @@
             "hidden": false,
             "name": {
               "uk": "Вбивств",
-              "en": "Murder"
+              "en": "Journalists killed"
             },
             "description": {
               "uk": "",
